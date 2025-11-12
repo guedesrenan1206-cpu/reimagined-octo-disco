@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planilha de Treino Pro – Renan Guedes</title>
+<meta name="description" content="Planilha completa com 3 níveis, planos por objetivo, planner semanal, calculadoras e rastreador de progresso.">
+<style>
+:root { --primary:#FF1F1F; --bg:#0f0f10; --text:#f5f5f7; --muted:#bdbdbd; --card:#17171a; --border:#2a2a2e; }
+* { box-sizing:border-box; } body { margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+a { color:inherit; } .container { max-width:1100px; margin:0 auto; padding:24px; } .btn { display:inline-flex; align-items:center; gap:10px; background:var(--primary); color:#fff; padding:14px 22px; border-radius:14px; font-weight:700; text-decoration:none; box-shadow:0 12px 24px rgba(255,31,31,.25); }
+.btn:hover { filter:brightness(1.05); } .btn-outline { background:transparent; border:1px solid var(--border); color:#e7e7e8; } .badge { display:inline-flex; align-items:center; gap:8px; background:#1f1f22; border:1px solid var(--border); color:#e7e7e8; border-radius:999px; padding:6px 12px; font-size:13px; }
+.grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; } .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:20px; }
+.header { position:sticky; top:0; z-index:50; backdrop-filter:saturate(140%) blur(6px); background:rgba(0,0,0,.45); border-bottom:1px solid var(--border); }
+.header .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; } .logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
+.logo-icon { width:36px; height:36px; border-radius:12px; background:var(--primary); display:grid; place-items:center; font-weight:900; }
+.hero { padding:64px 0; display:grid; grid-template-columns:1.2fr 1fr; gap:24px; align-items:center; } .lead { color:var(--muted); }
+.kit { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:12px; } .kit .box { height:120px; border-radius:12px; border:1px solid var(--border); background:linear-gradient(140deg,#151517,#0e0e10); }
+.section { padding:56px 0; } .faq-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .footer { padding:32px 0; color:#a9a9ad; border-top:1px solid var(--border); }
+.small { font-size:13px; color:#9a9aa0; } .strike { text-decoration:line-through; color:#b5b5bb; } .center { text-align:center; } ul.clean { padding-left:18px; margin:0; }
+@media (max-width:1024px) { .hero { grid-template-columns:1fr; } .grid-3, .faq-grid { grid-template-columns:1fr; } .grid-2 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#top" class="logo">
+        <div class="logo-icon">🏋️</div>
+        <div>
+          <div style="font-size:12px;color:#c9c9cf;line-height:1;">Renan Guedes | Kit Celular 24/7</div>
+          <strong>Planilha de Treino Pro</strong>
+        </div>
+      </a>
+      <nav class="hide-sm" style="display:flex;gap:18px;color:#d6d6db;font-size:14px;">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#preco">Preço</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div style="display:flex;gap:10px;">
+        <a class="btn btn-outline" href="https://wa.me/5511973874419?text=Quero%20a%20Planilha%20de%20Treino%20Pro" target="_blank">Suporte WhatsApp</a>
+        <a class="btn" href="https://pay.kiwify.com.br/SEU-CHECKOUT" target="_blank">Começar agora →</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="container hero">
+      <div>
+        <span class="badge">Do zero ao avançado</span>
+        <h1 style="font-size:46px;line-height:1.1;margin:12px 0 8px 0;">Treine com <em>clareza</em> e evolua com <span style="color:var(--primary);">progressão semanal</span></h1>
+        <p class="lead">Planilha completa com 3 níveis (iniciante, intermediário e avançado), planos por objetivo (emagrecimento, hipertrofia e em casa), planner semanal, calculadoras e rastreador de progresso.</p>
+        <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+          <a class="btn" href="https://pay.kiwify.com.br/SEU-CHECKOUT" target="_blank">Garantir meu acesso por R$ 39 →</a>
+          <a class="btn btn-outline" href="#beneficios">Ver benefícios</a>
+        </div>
+        <p class="small" style="margin-top:8px;">Oferta de lançamento: de <span class="strike">R$ 79</span> por <strong>R$ 39</strong> (100 primeiras compras) • Garantia 7 dias</p>
+      </div>
+      <div class="card">
+        <div class="kit">
+          <div class="box"></div>
+          <div class="box"></div>
+          <div class="box"></div>
+        </div>
+        <div class="kit">
+          <div class="box"></div>
+          <div class="box"></div>
+          <div class="box"></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px;color:#cfcfd4;font-size:14px;">
+          <div>⏱ Planner 3x/4x/5x</div>
+          <div>📈 Rastreador de PRs</div>
+          <div>🎯 Progressão guiada</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios" class="container section">
+      <div class="grid-3">
+        <div class="card"><strong>3 Níveis prontos</strong><p class="small">Iniciante, Intermediário e Avançado – escolha um por ciclo e evolua com segurança.</p></div>
+        <div class="card"><strong>Planos por objetivo</strong><p class="small">Emagrecimento (3x/5x), Hipertrofia (4x) e Em Casa (3x) – plug-and-play.</p></div>
+        <div class="card"><strong>Resultados mensuráveis</strong><p class="small">Acompanhe cargas, RPE, medidas e 1RM semanalmente com clareza.</p></div>
+        <div class="card"><strong>Execução segura</strong><p class="small">Checklists de técnica, aquecimento e descanso para treinar sem adivinhação.</p></div>
+        <div class="card"><strong>Rotina sob controle</strong><p class="small">Planner simples para organizar seus treinos na semana (3x/4x/5x).</p></div>
+        <div class="card"><strong>Onboarding fácil</strong><p class="small">Guia rápido + roteiro para começar hoje, sem travar.</p></div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="container section">
+      <div class="grid-2">
+        <div>
+          <h2 style="margin:0 0 8px 0;font-size:32px;">Como funciona</h2>
+          <ol class="small" style="display:grid;gap:8px;">
+            <li><span style="color:var(--primary);">1.</span> Compre e receba o acesso imediato.</li>
+            <li><span style="color:var(--primary);">2.</span> Escolha seu nível ou plano por objetivo.</li>
+            <li><span style="color:var(--primary);">3.</span> Defina os dias no Planner (3x/4x/5x).</li>
+            <li><span style="color:var(--primary);">4.</span> Registre séries, reps, cargas e RPE.</li>
+            <li><span style="color:var(--primary);">5.</span> Progrida +2,5% / +5% / +7,5% por semana com segurança.</li>
+          </ol>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+            <span class="badge">Atualizações futuras inclusas</span>
+            <span class="badge">Garantia 7 dias</span>
+            <span class="badge">Uso pessoal</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 10px 0;">O que você recebe</h3>
+          <ul class="clean small" style="display:grid;gap:8px;">
+            <li>Planilha (Excel/Sheets) com 3 níveis e planos de objetivo</li>
+            <li>Planner semanal, biblioteca de exercícios e calculadoras (IMC, TMB, 1RM)</li>
+            <li>Rastreador de peso, medidas e PRs</li>
+            <li>Guia rápido (PDF) + roteiro de onboarding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="preco" class="container section">
+      <div class="grid-2">
+        <div>
+          <h2 style="margin:0 0 8px 0;font-size:32px;">Oferta de lançamento</h2>
+          <p class="small">Preço âncora <span class="strike">R$ 79</span> • Promoção <strong>R$ 39</strong> para as 100 primeiras compras.</p>
+        </div>
+        <div class="card" style="border-color:#8b1a1a;background:rgba(255,31,31,.08)">
+          <p class="small" style="margin-top:0;">Inclui atualizações futuras + garantia de 7 dias.</p>
+          <a class="btn" href="https://pay.kiwify.com.br/SEU-CHECKOUT" target="_blank">Comprar agora →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="container section">
+      <h2 style="margin:0 0 12px 0;font-size:32px;">Perguntas frequentes</h2>
+      <div class="faq-grid">
+        <div class="card"><strong>Funciona para treino em casa?</strong><p class="small">Sim. Há um plano Em Casa 3x com poucos equipamentos.</p></div>
+        <div class="card"><strong>Preciso de consultoria individual?</strong><p class="small">Não. O material é autoexplicativo, com guia e roteiro de onboarding.</p></div>
+        <div class="card"><strong>Posso compartilhar a planilha?</strong><p class="small">Licença de uso pessoal. Você recebe atualizações futuras.</p></div>
+      </div>
+    </section>
+
+    <section class="container section center">
+      <div class="card" style="padding:28px;">
+        <h3 style="margin:0;">Pronto para treinar com clareza?</h3>
+        <p class="small">Clique para garantir o acesso imediato à Planilha de Treino Pro.</p>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px;">
+          <a class="btn" href="https://pay.kiwify.com.br/SEU-CHECKOUT" target="_blank">Quero começar agora →</a>
+          <a class="btn btn-outline" href="https://wa.me/5511973874419?text=Quero%20a%20Planilha%20de%20Treino%20Pro" target="_blank">Tirar dúvida no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;">
+      <p>© 2025 Renan Guedes | Kit Celular 24/7 • Conteúdo educativo. Procure um profissional de saúde para avaliação individual.</p>
+      <a href="#top" class="small">Voltar ao topo</a>
+    </div>
+  </footer>
+</body>
+</html>
